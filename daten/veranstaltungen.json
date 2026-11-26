@@ -35,6 +35,18 @@
     "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
     "status": "EventScheduled"
   },
+  "120163": {
+    "name": "Erleuchtungsfest in der Warnemünder Alexandrinenstraße",
+    "start": "2026-11-27T17:00",
+    "ende": "2026-11-27",
+    "ort": "Warnemünde",
+    "termin": "",
+    "zeit": "ab 17:00 Uhr",
+    "beschreibung": "In der nördlichen Alexandrinenstraße (Achterreeg) wird zum dritten Mal das beliebte Erleuchtungsfest gefeiert. Wenn an 20 Laternen die Weihnachtssterne angeschaltet werden, tauchen sie die Straße in festliches Licht und …",
+    "details": "",
+    "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
+    "status": "EventScheduled"
+  },
   "70302": {
     "name": "Warnemünder Weihnachts- und Neujahrsmarkt",
     "start": "2026-11-28T11:00",
@@ -76,17 +88,5 @@
     "kategorien": [
       "Weihnachtsmärkte"
     ]
-  },
-  "118660": {
-    "name": "Premiere: Love letters",
-    "start": "2026-12-06T20:00",
-    "ende": "2026-12-06",
-    "ort": "Kleine Komödie, Rostocker Straße 8, 18119 Warnemünde",
-    "termin": "",
-    "zeit": "ab 20:00 Uhr",
-    "beschreibung": "Lassen Sie sich von diesem preisgekrönten Theaterstück mitreißen, das mit Witz und Gefühl von Liebe sowie verpassten Chancen berichtet.",
-    "details": "",
-    "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
-    "status": "EventScheduled"
   }
 }

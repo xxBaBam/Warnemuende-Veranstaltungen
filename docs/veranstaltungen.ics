@@ -249,6 +249,24 @@ URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:120163@veranstaltungen-warnemuende
+DTSTAMP:20261126T143245Z
+LAST-MODIFIED:20261126T143245Z
+SEQUENCE:1
+DTSTART:20261127T160000Z
+DTEND:20261127T180000Z
+SUMMARY:Erleuchtungsfest in der Warnemünder Alexandrinenstraße
+LOCATION:Warnemünde
+DESCRIPTION:27.11.2026\, 17:00 Uhr\nZeit: ab 17:00 Uhr\nOrt: Warnemünde\n
+ \nIn der nördlichen Alexandrinenstraße (Achterreeg) wird zum dritten Mal
+  das beliebte Erleuchtungsfest gefeiert. Wenn an 20 Laternen die Weihnacht
+ ssterne angeschaltet werden\, tauchen sie die Straße in festliches Licht 
+ und …\n\nMehr Infos: https://www.ostsee.de/warnemuende/veranstaltungen.p
+ hp\nQuelle: ostsee.de – Angaben ohne Gewähr.
+URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:70302@veranstaltungen-warnemuende
 DTSTAMP:20261110T162819Z
 LAST-MODIFIED:20261110T162819Z
@@ -307,23 +325,5 @@ DESCRIPTION:04.12.2026\nOrt: Heimatmuseum\, Alexandrinenstraße 30/31\, 18
 URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 CATEGORIES:Weihnachtsmärkte
-END:VEVENT
-BEGIN:VEVENT
-UID:118660@veranstaltungen-warnemuende
-DTSTAMP:20261110T162819Z
-LAST-MODIFIED:20261110T162819Z
-SEQUENCE:1
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
-SUMMARY:Premiere: Love letters
-LOCATION:Kleine Komödie\, Rostocker Straße 8\, 18119 Warnemünde
-DESCRIPTION:06.12.2026\, 20:00 Uhr\nZeit: ab 20:00 Uhr\nOrt: Kleine Komöd
- ie\, Rostocker Straße 8\, 18119 Warnemünde\n\nLassen Sie sich von diesem
-  preisgekrönten Theaterstück mitreißen\, das mit Witz und Gefühl von L
- iebe sowie verpassten Chancen berichtet.\n\nMehr Infos: https://www.ostsee
- .de/warnemuende/veranstaltungen.php\nQuelle: ostsee.de – Angaben ohne Ge
- währ.
-URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
-TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
