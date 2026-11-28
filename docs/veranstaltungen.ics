@@ -326,4 +326,22 @@ URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 CATEGORIES:Weihnachtsmärkte
 END:VEVENT
+BEGIN:VEVENT
+UID:118660@veranstaltungen-warnemuende
+DTSTAMP:20261128T134349Z
+LAST-MODIFIED:20261128T134349Z
+SEQUENCE:1
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Premiere: Love letters
+LOCATION:Kleine Komödie\, Rostocker Straße 8\, 18119 Warnemünde
+DESCRIPTION:06.12.2026\, 20:00 Uhr\nZeit: ab 20:00 Uhr\nOrt: Kleine Komöd
+ ie\, Rostocker Straße 8\, 18119 Warnemünde\n\nLassen Sie sich von diesem
+  preisgekrönten Theaterstück mitreißen\, das mit Witz und Gefühl von L
+ iebe sowie verpassten Chancen berichtet.\n\nMehr Infos: https://www.ostsee
+ .de/warnemuende/veranstaltungen.php\nQuelle: ostsee.de – Angaben ohne Ge
+ währ.
+URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
