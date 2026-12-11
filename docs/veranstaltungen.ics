@@ -423,9 +423,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:37252@veranstaltungen-warnemuende
-DTSTAMP:20261130T161743Z
-LAST-MODIFIED:20261130T161743Z
-SEQUENCE:1
+DTSTAMP:20261211T213146Z
+LAST-MODIFIED:20261211T213146Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270215
 SUMMARY:Warnemünder Wintervergnügen
@@ -434,11 +434,11 @@ DESCRIPTION:10.02.2027 bis 14.02.2027\nZeit: 10:00 bis 19:00 Uhr\nOrt: Str
  and – Höhe Leuchtturm\, Seestraße\, 18119 Warnemünde\n\nWinterliches 
  Erlebnis mit einem umfangreichen Veranstaltungsangebot mit Lagerfeuern\, M
  usik und wärmenden Köstlichkeiten für große und kleine Gäste. Freuen 
- Sie sich auf täglich wechselnde Highlights wie das Eisbaden der "Rostocke
- r Seehunde" und spektakuläres Eisskulpturschnitzen.\n\nVeranstaltungen vo
- n der Bahnhofsbrücke bis zum Strand\, auf dem Leuchtturmplatz und auf der
-  Promenade.\n\nMehr Infos: https://www.ostsee.de/warnemuende/warnemuender-
- wintervergnuegen.php\nQuelle: ostsee.de – Angaben ohne Gewähr.
+ Sie sich auf täglich wechselnde Highlights wie das Eisbaden der „Rostoc
+ ker Seehunde“ und spektakuläres Eisskulpturschnitzen.\n\nVeranstaltunge
+ n von der Bahnhofsbrücke bis zum Strand\, auf dem Leuchtturmplatz und auf
+  der Promenade.\n\nMehr Infos: https://www.ostsee.de/warnemuende/warnemuen
+ der-wintervergnuegen.php\nQuelle: ostsee.de – Angaben ohne Gewähr.
 URL:https://www.ostsee.de/warnemuende/warnemuender-wintervergnuegen.php
 TRANSP:TRANSPARENT
 END:VEVENT
