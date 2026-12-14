@@ -422,6 +422,25 @@ URL:https://www.ostsee.de/warnemuende/turmleuchten-leuchtturm-in-flammen.p
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:120337@veranstaltungen-warnemuende
+DTSTAMP:20261214T214504Z
+LAST-MODIFIED:20261214T214504Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Gastspiel: Gut im Abgang – Der Jahresrückblick 2026
+LOCATION:Kleine Komödie\, Rostocker Straße 8\, 18119 Warnemünde
+DESCRIPTION:23.01.2027\nOrt: Kleine Komödie\, Rostocker Straße 8\, 18119
+  Warnemünde\n\nZeiten: 16:00 und 20:00 Uhr\n\nDas renommierte Berliner Ka
+ barett-Theater „Die Distel“ blickt satirisch auf das Jahr 2026 zurück
+  – von der Winterolympiade und der Fußball-WM über unzählige Landtags
+ wahlen bis hin zu Donald Trumps anhaltenden …\n\nMehr Infos: https://www
+ .ostsee.de/warnemuende/veranstaltungen.php\nQuelle: ostsee.de – Angaben 
+ ohne Gewähr.
+URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:37252@veranstaltungen-warnemuende
 DTSTAMP:20261211T213146Z
 LAST-MODIFIED:20261211T213146Z
