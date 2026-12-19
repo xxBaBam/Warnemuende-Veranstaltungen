@@ -229,4 +229,23 @@ DESCRIPTION:24.12.2026 bis 26.12.2026\nZeit: ab 10:00 Uhr\nOrt: Strand –
 URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:119610@veranstaltungen-warnemuende
+DTSTAMP:20261219T102211Z
+LAST-MODIFIED:20261219T102211Z
+SEQUENCE:1
+DTSTART:20261224T093000Z
+DTEND:20261224T120000Z
+SUMMARY:Weihnachtliche Bescherung
+LOCATION:Warnemünder Vogtei\, Am Strom 59\, 18119 Warnemünde
+DESCRIPTION:24.12.2026\, 10:30–13:00 Uhr\nZeit: 10:30 bis 13:00 Uhr\nOrt
+ : Warnemünder Vogtei\, Am Strom 59\, 18119 Warnemünde\n\nDer Weihnachtsm
+ ann ist da! Gemeinsam mit seinem Weihnachtsengel macht er auf dem Seenotkr
+ euzer ARKONA vor der Vogtei fest und verteilt süße Überraschungen an di
+ e Kleinen. Für die passende festliche Stimmung sorgen …\n\nMehr Infos: 
+ https://www.ostsee.de/warnemuende/veranstaltungen.php\nQuelle: ostsee.de 
+ – Angaben ohne Gewähr.
+URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

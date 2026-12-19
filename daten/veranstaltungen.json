@@ -148,5 +148,17 @@
     "details": "",
     "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
     "status": "EventScheduled"
+  },
+  "119610": {
+    "name": "Weihnachtliche Bescherung",
+    "start": "2026-12-24T10:30",
+    "ende": "2026-12-24T13:00",
+    "ort": "Warnemünder Vogtei, Am Strom 59, 18119 Warnemünde",
+    "termin": "",
+    "zeit": "10:30 bis 13:00 Uhr",
+    "beschreibung": "Der Weihnachtsmann ist da! Gemeinsam mit seinem Weihnachtsengel macht er auf dem Seenotkreuzer ARKONA vor der Vogtei fest und verteilt süße Überraschungen an die Kleinen. Für die passende festliche Stimmung sorgen …",
+    "details": "",
+    "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
+    "status": "EventScheduled"
   }
 }
