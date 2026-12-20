@@ -248,4 +248,23 @@ DESCRIPTION:24.12.2026\, 10:30–13:00 Uhr\nZeit: 10:30 bis 13:00 Uhr\nOrt
 URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:118853@veranstaltungen-warnemuende
+DTSTAMP:20261220T102823Z
+LAST-MODIFIED:20261220T102823Z
+SEQUENCE:1
+DTSTART:20261228T190000Z
+DTEND:20261228T210000Z
+SUMMARY:Merci\, Chérie
+LOCATION:Kleine Komödie\, Rostocker Straße 8\, 18119 Warnemünde
+DESCRIPTION:28.12.2026\, 20:00 Uhr\nZeit: ab 20:00 Uhr\nOrt: Kleine Komöd
+ ie\, Rostocker Straße 8\, 18119 Warnemünde\n\nTauchen Sie ein in die mus
+ ikalische Welt von Udo Jürgens und schwelgen Sie in unvergesslichen Erinn
+ erungen. Der Schauspieler Frank Buchwald präsentiert bekannte Hits\, selt
+ en gehörte Stücke sowie charmante Texte und wird …\n\nMehr Infos: http
+ s://www.ostsee.de/warnemuende/veranstaltungen.php\nQuelle: ostsee.de – A
+ ngaben ohne Gewähr.
+URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
