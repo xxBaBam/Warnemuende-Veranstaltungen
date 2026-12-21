@@ -267,4 +267,23 @@ DESCRIPTION:28.12.2026\, 20:00 Uhr\nZeit: ab 20:00 Uhr\nOrt: Kleine Komöd
 URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:120346@veranstaltungen-warnemuende
+DTSTAMP:20261221T122431Z
+LAST-MODIFIED:20261221T122431Z
+SEQUENCE:1
+DTSTART:20261229T190000Z
+DTEND:20261230T225900Z
+SUMMARY:Edith – Chansons für die Ewigkeit
+LOCATION:Kleine Komödie\, Rostocker Straße 8\, 18119 Warnemünde
+DESCRIPTION:29.12.2026 bis 30.12.2026\, 20:00 Uhr\nZeit: ab 20:00 Uhr\nOrt
+ : Kleine Komödie\, Rostocker Straße 8\, 18119 Warnemünde\n\nSängerin J
+ acqueline Boulanger erweckt gemeinsam mit dem Pianisten Robert Nersessov u
+ nd dem Kontrabassisten Michael Bahlk die unvergessenen Chansons von Edith 
+ Piaf zu neuem Leben. Zwischen den musikalischen Meilensteinen …\n\nMehr 
+ Infos: https://www.ostsee.de/warnemuende/veranstaltungen.php\nQuelle: osts
+ ee.de – Angaben ohne Gewähr.
+URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
