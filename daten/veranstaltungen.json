@@ -199,5 +199,17 @@
     "kategorien": [
       "Silvester"
     ]
+  },
+  "107732": {
+    "name": "Trompete, Saxophon & Orgel in der Silvesternacht",
+    "start": "2026-12-31T21:00",
+    "ende": "2026-12-31T22:00",
+    "ort": "Evangelische Kirche, Kirchenplatz, 18119 Warnemünde",
+    "termin": "",
+    "zeit": "21:00 bis 22:00 Uhr",
+    "beschreibung": "Mit festlicher Musik und Lesungen begleiten Carsten Tupaika (Trompete & Corno da caccia), Annette Tupaika (Saxophone) und Sven Werner (Orgel) das Publikum am Silvesterabend in den Jahreswechsel.",
+    "details": "",
+    "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
+    "status": "EventScheduled"
   }
 }
