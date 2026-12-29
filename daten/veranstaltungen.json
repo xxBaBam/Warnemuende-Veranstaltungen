@@ -211,5 +211,17 @@
     "details": "",
     "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
     "status": "EventScheduled"
+  },
+  "120347": {
+    "name": "Neujahrsbaden",
+    "start": "2027-01-01T14:00",
+    "ende": "2027-01-01",
+    "ort": "Strand – Höhe Rettungsturm, Seestraße, 18119 Warnemünde",
+    "termin": "",
+    "zeit": "ab 14:00 Uhr",
+    "beschreibung": "mit den Eisbademeisters",
+    "details": "",
+    "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
+    "status": "EventScheduled"
   }
 }
