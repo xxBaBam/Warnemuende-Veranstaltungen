@@ -281,7 +281,7 @@ def fmt_range(e: dict) -> str:
 
 def render_ics(events: dict) -> str:
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//veranstaltungen-warnemuende//DE", "CALSCALE:GREGORIAN",
-             "METHOD:PUBLISH", "X-WR-CALNAME:Veranstaltungen Warnemünde", "X-WR-TIMEZONE:Europe/Berlin",
+             "METHOD:PUBLISH", "NAME:Veranstaltungen Warnemünde", "X-WR-CALNAME:Veranstaltungen Warnemünde", "X-WR-TIMEZONE:Europe/Berlin",
              "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
     for eid, e in events.items():
         cancelled = e.get("status") in ("EventCancelled",)
@@ -347,10 +347,10 @@ Neue Termine und Änderungen kommen täglich von selbst dazu.</p>
 
 <h2>Abonnieren</h2>
 <a class="btn" id="ios" href="veranstaltungen.ics">iPhone / iPad / Mac: Abonnieren</a>
-<a class="btn g" id="google" href="https://calendar.google.com/">Android / Google Kalender: Abonnieren</a>
+<a class="btn g" id="google" href="https://calendar.google.com/" target="_blank" rel="noopener">Android / Google Kalender: Abonnieren</a>
 <div class="box">
 <small><strong>iPhone:</strong> „Abonnieren“ → „Hinzufügen“. Für iPhone <em>und</em> iPad: Kalender-App → „Kalender“ → „Kalender hinzufügen“ → „Kalenderabo hinzufügen“ → Adresse unten eingeben → bei „Account“ iCloud wählen.<br>
-<strong>Google / Android:</strong> Knopf antippen – Google Kalender öffnet sich im Browser (Chrome). Mit dem Google-Konto anmelden, das auch dein Handy nutzt, und „Hinzufügen“ tippen. Die Termine erscheinen danach auch in der Kalender-App auf dem Handy. Am PC geht es auch über calendar.google.com → „Weitere Kalender“ → „+“ → „Per URL“.</small>
+<strong>Google / Android:</strong> Knopf antippen – Google Kalender öffnet sich im Browser. Mit dem Google-Konto anmelden, das auch dein Handy nutzt, und „Hinzufügen“ tippen. Die Termine erscheinen danach auch in der Kalender-App auf dem Handy. Kommt auf dem Handy keine Frage zum Hinzufügen? Dann diese Seite einmal am Computer öffnen und dort auf den Knopf klicken – das ist nur einmal nötig.</small>
 </div>
 <p>Abo-Adresse:</p>
 <div class="box"><code id="url"></code></div>
@@ -366,14 +366,10 @@ maßgeblich sind die Angaben der Veranstalter.</small></p>
   var webcal = url.replace(/^https?:/, "webcal:");
   document.getElementById("url").textContent = url;
   document.getElementById("ios").href = webcal;
-  // Android: Link ausdruecklich im Chrome-Browser oeffnen. Sonst faengt die Google-Kalender-App ihn ab,
-  // und die App kann Kalender nicht per Adresse abonnieren (nach dem Zustimmen passiert dort nichts).
-  var gweb = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
-  if (/Android/i.test(navigator.userAgent)) {{
-    gweb = "intent://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal) +
-      "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(gweb) + ";end";
-  }}
-  document.getElementById("google").href = gweb;
+  // Wie beim Klaashahns-Abo: Google-Adresse /calendar/u/0/r (die Android-App faengt sie nicht ab, der Browser oeffnet),
+  // cid nur als webcal (https lehnt Google hier ab) und mit eigenem Zusatz, weil Google je Adresse zwischenspeichert.
+  document.getElementById("google").href =
+    "https://calendar.google.com/calendar/u/0/r?cid=" + encodeURIComponent(webcal + "?google=1");
 </script>
 </body>
 </html>
