@@ -350,7 +350,7 @@ Neue Termine und Änderungen kommen täglich von selbst dazu.</p>
 <a class="btn g" id="google" href="https://calendar.google.com/">Android / Google Kalender: Abonnieren</a>
 <div class="box">
 <small><strong>iPhone:</strong> „Abonnieren“ → „Hinzufügen“. Für iPhone <em>und</em> iPad: Kalender-App → „Kalender“ → „Kalender hinzufügen“ → „Kalenderabo hinzufügen“ → Adresse unten eingeben → bei „Account“ iCloud wählen.<br>
-<strong>Google:</strong> Knopf antippen und „Hinzufügen“. Öffnet sich nur die App: im Chrome-Menü „Desktopwebsite“ einschalten oder am PC über calendar.google.com → „Weitere Kalender“ → „+“ → „Per URL“.</small>
+<strong>Google / Android:</strong> Knopf antippen – Google Kalender öffnet sich im Browser (Chrome). Mit dem Google-Konto anmelden, das auch dein Handy nutzt, und „Hinzufügen“ tippen. Die Termine erscheinen danach auch in der Kalender-App auf dem Handy. Am PC geht es auch über calendar.google.com → „Weitere Kalender“ → „+“ → „Per URL“.</small>
 </div>
 <p>Abo-Adresse:</p>
 <div class="box"><code id="url"></code></div>
@@ -366,7 +366,14 @@ maßgeblich sind die Angaben der Veranstalter.</small></p>
   var webcal = url.replace(/^https?:/, "webcal:");
   document.getElementById("url").textContent = url;
   document.getElementById("ios").href = webcal;
-  document.getElementById("google").href = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
+  // Android: Link ausdruecklich im Chrome-Browser oeffnen. Sonst faengt die Google-Kalender-App ihn ab,
+  // und die App kann Kalender nicht per Adresse abonnieren (nach dem Zustimmen passiert dort nichts).
+  var gweb = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
+  if (/Android/i.test(navigator.userAgent)) {{
+    gweb = "intent://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal) +
+      "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(gweb) + ";end";
+  }}
+  document.getElementById("google").href = gweb;
 </script>
 </body>
 </html>
