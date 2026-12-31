@@ -340,4 +340,24 @@ DESCRIPTION:01.01.2027\, 14:00 Uhr\nZeit: ab 14:00 Uhr\nOrt: Strand – H
 URL:https://www.ostsee.de/warnemuende/veranstaltungen.php
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:73992@veranstaltungen-warnemuende
+DTSTAMP:20261231T124542Z
+LAST-MODIFIED:20261231T124542Z
+SEQUENCE:1
+DTSTART:20270101T140000Z
+DTEND:20270101T210000Z
+SUMMARY:Warnemünder Turmleuchten
+LOCATION:Am Leuchtturm\, 18111 Warnemünde
+DESCRIPTION:01.01.2027\, 15:00–22:00 Uhr\nZeit: 15:00 bis 22:00 Uhr\nOrt
+ : Am Leuchtturm\, 18111 Warnemünde\n\nDas Highlight zum Jahresauftakt: Sc
+ hon traditionell wird das neue Jahr mit einem bunten Showprogramm begrüß
+ t. Erleben Sie eine Lasershow und Feuerwerk mit musikalischer Untermalung 
+ unter dem Motto: "Unsere Zeit"! …\n\nMehr Infos: https://www.ostsee.de/w
+ arnemuende/turmleuchten-leuchtturm-in-flammen.php\nQuelle: ostsee.de – A
+ ngaben ohne Gewähr.
+URL:https://www.ostsee.de/warnemuende/turmleuchten-leuchtturm-in-flammen.p
+ hp
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

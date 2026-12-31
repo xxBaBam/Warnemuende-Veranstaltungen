@@ -223,5 +223,17 @@
     "details": "",
     "url": "https://www.ostsee.de/warnemuende/veranstaltungen.php",
     "status": "EventScheduled"
+  },
+  "73992": {
+    "name": "Warnemünder Turmleuchten",
+    "start": "2027-01-01T15:00",
+    "ende": "2027-01-01T22:00",
+    "ort": "Am Leuchtturm, 18111 Warnemünde",
+    "termin": "",
+    "zeit": "15:00 bis 22:00 Uhr",
+    "beschreibung": "Das Highlight zum Jahresauftakt: Schon traditionell wird das neue Jahr mit einem bunten Showprogramm begrüßt. Erleben Sie eine Lasershow und Feuerwerk mit musikalischer Untermalung unter dem Motto: \"Unsere Zeit\"! …",
+    "details": "",
+    "url": "https://www.ostsee.de/warnemuende/turmleuchten-leuchtturm-in-flammen.php",
+    "status": "EventScheduled"
   }
 }
